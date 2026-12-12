@@ -198,3 +198,8 @@ p { margin: 0 0 1em; }
 .form-status.ok { color: #137333; }
 .form-status.err { color: #c5221f; }
 .btn:disabled { opacity: .6; cursor: wait; }
+.note { margin-top: 28px; color: var(--muted); font-size: .9rem; font-style: italic; text-align: center; }
+.note-left { text-align: left; margin: -4px 0 24px; }
+.disclaimer { margin-top: 18px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.12); }
+.disclaimer p { margin: 0; font-size: .82rem; line-height: 1.55; color: #8ea3c2; max-width: 900px; }
+.disclaimer strong { color: #c3d2e8; }
