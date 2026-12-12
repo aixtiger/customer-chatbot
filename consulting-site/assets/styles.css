@@ -156,3 +156,7 @@ p { margin: 0 0 1em; }
   .brand-sub { display: none; }
   .hero-stats { gap: 28px; }
 }
+
+.section-intro { color: var(--muted); max-width: 680px; margin-top: -0.4em; }
+.links-row { margin-top: 20px; font-weight: 500; }
+.awards { color: var(--muted); font-size: .92rem; }
