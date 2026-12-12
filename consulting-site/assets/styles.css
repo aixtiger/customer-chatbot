@@ -108,10 +108,10 @@ p { margin: 0 0 1em; }
 /* About */
 .about { display: grid; grid-template-columns: 320px 1fr; gap: 56px; align-items: center; }
 .about-photo {
-  aspect-ratio: 4/5; border-radius: var(--radius); overflow: hidden;
-  background: linear-gradient(160deg, #dbe5f5, #c4d3ea); display: grid; place-items: center; color: var(--muted);
+  aspect-ratio: 1; border-radius: 50%; overflow: hidden;
+  background: #dbe5f5; box-shadow: 0 0 0 8px #fff, 0 20px 40px rgba(11,31,58,.15);
 }
-.about-photo img { width: 100%; height: 100%; object-fit: cover; }
+.about-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .creds { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
 .creds li { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: .9rem; }
 
