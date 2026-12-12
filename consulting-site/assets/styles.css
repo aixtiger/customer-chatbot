@@ -195,3 +195,6 @@ p { margin: 0 0 1em; }
 }
 .blog-grid { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 640px) { .blog-grid { grid-template-columns: 1fr; } }
+.form-status.ok { color: #137333; }
+.form-status.err { color: #c5221f; }
+.btn:disabled { opacity: .6; cursor: wait; }

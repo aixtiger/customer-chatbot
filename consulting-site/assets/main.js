@@ -17,10 +17,9 @@ const form = document.querySelector(".form");
 const status = form.querySelector(".form-status");
 form.addEventListener("submit", async (e) => {
   e.preventDefault();
-  if (form.action.includes("YOUR_FORM_ID")) {
-    status.textContent = "Form not connected yet. Please email me directly.";
-    return;
-  }
+  const btn = form.querySelector('button[type="submit"]');
+  btn.disabled = true;
+  status.className = "form-status";
   status.textContent = "Sending…";
   try {
     const res = await fetch(form.action, {
@@ -30,11 +29,16 @@ form.addEventListener("submit", async (e) => {
     });
     if (res.ok) {
       form.reset();
-      status.textContent = "Thanks! I'll be in touch within one business day.";
+      status.classList.add("ok");
+      status.textContent = "Thanks! Your message was sent. I'll be in touch within one business day.";
     } else {
-      status.textContent = "Something went wrong. Please email me directly.";
+      status.classList.add("err");
+      status.textContent = "Sorry, something went wrong. Please try again or email hello@shirazadvisory.ca.";
     }
   } catch {
-    status.textContent = "Network error. Please email me directly.";
+    status.classList.add("err");
+    status.textContent = "Network error. Please try again or email hello@shirazadvisory.ca.";
+  } finally {
+    btn.disabled = false;
   }
 });
