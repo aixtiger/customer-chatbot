@@ -7,7 +7,7 @@
   --accent: #1f6feb;
   --accent-dark: #1857bd;
   --radius: 14px;
-  --max: 1120px;
+  --max: 1200px;
 }
 
 * { box-sizing: border-box; }
@@ -160,3 +160,38 @@ p { margin: 0 0 1em; }
 .section-intro { color: var(--muted); max-width: 680px; margin-top: -0.4em; }
 .links-row { margin-top: 20px; font-weight: 500; }
 .awards { color: var(--muted); font-size: .92rem; }
+
+/* Hero two-column with profile card */
+.hero-inner { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+.hero h1 { font-size: clamp(2.1rem, 4vw, 3.2rem); }
+.profile-card {
+  background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14);
+  border-radius: 18px; padding: 28px; backdrop-filter: blur(6px); color: #c3d2e8; font-size: .95rem;
+}
+.profile-head { display: flex; align-items: center; gap: 18px; margin-bottom: 18px; }
+.profile-photo {
+  width: 104px; height: 104px; border-radius: 50%; flex-shrink: 0; object-fit: cover;
+  box-shadow: 0 0 0 4px rgba(255,255,255,.9), 0 10px 24px rgba(0,0,0,.3);
+}
+.profile-card h2 { color: #fff; font-size: 1.45rem; margin: 0 0 4px; }
+.profile-role { color: #8fb8ff; font-weight: 500; font-size: .9rem; margin: 0; }
+.profile-card .creds { margin: 16px 0; gap: 8px; }
+.profile-card .creds li { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.18); color: #e4ecf8; font-size: .8rem; padding: 4px 12px; }
+.profile-links { margin: 0; font-weight: 500; }
+.profile-links a { color: #fff; }
+
+/* Blog */
+.blog-grid .post { display: flex; flex-direction: column; color: inherit; }
+.blog-grid .post:hover { text-decoration: none; }
+.post-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.post-meta time { color: var(--muted); font-size: .85rem; }
+.post h3 { color: var(--navy); }
+.post p { flex: 1; }
+.read-more { margin-top: 16px; color: var(--accent); font-weight: 600; font-size: .92rem; }
+.blog-more { margin-top: 32px; text-align: center; font-weight: 600; }
+
+@media (max-width: 1000px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+}
+.blog-grid { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 640px) { .blog-grid { grid-template-columns: 1fr; } }
