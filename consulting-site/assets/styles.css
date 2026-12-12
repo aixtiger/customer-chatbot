@@ -203,3 +203,8 @@ p { margin: 0 0 1em; }
 .disclaimer { margin-top: 18px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.12); }
 .disclaimer p { margin: 0; font-size: .82rem; line-height: 1.55; color: #8ea3c2; max-width: 900px; }
 .disclaimer strong { color: #c3d2e8; }
+.sub-head { margin-top: 56px; font-size: 1.35rem; }
+.pubs { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 12px; }
+.pubs li { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.pubs a { font-weight: 600; }
+.pubs span { color: var(--muted); font-size: .92rem; }
